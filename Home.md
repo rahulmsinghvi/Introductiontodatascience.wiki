@@ -7,3 +7,5 @@ Along with basic python knowledge, a user need to know a little bit about numpy 
 
 I highly recommend to watch the course videos and practice the code in every week.
 Also, try out the assignment in the week's folder
+
+The course is compiled and executed in Python 2.7
